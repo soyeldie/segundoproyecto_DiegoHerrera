@@ -9,3 +9,8 @@ __pycache__
 *.pyzw
 *.pyzwz
 .DS_Store
+datos/
+datos/
+sp500_*.csv
+__MACOSX/
+.venv/
